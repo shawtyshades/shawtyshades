@@ -75,8 +75,7 @@
 <div class="overlay" id="overlay">
     <div class="popup">
         <h2>WARNING</h2>
-        <p>This drawing app may not be formatted/calibrated correctly for your mobile devices (such as phones or tablets)<br> It is recommended to use a desktop browser for the best experience.<br> Also, I still have
-        to add an eraser and fill tools, so... yeah</p>
+        <p>This drawing app may not be formatted/calibrated correctly for your mobile devices (such as phones or tablets)<br> It is recommended to use a desktop browser for the best experience.</p>
         <button class="popupCloseBtn" id="closePopup">Close</button>
     </div>
 </div>
@@ -100,10 +99,13 @@
 
     
 <div class="tools">
+            <button onClick="saveImage()" class="button">Save</button>
             <button onClick="undo()" type="button" class="button">Undo</button>
             <button onClick="redo()" type="button" class="button">Redo</button>
-            <button onClick="clearCanvas()" class="button">Clear</button>
-            <button onClick="saveImage()" class="button">Save</button>
+            <button onclick="useBrush()" class="button">Brush</button>
+            <button onclick="useFill()" class="button">Fill</button>
+            <button onclick="useEraser()" class="button">Eraser</button>
+
 
     <div class="container">
             <div onClick="change_color(this)" class="color-field" style="background: red;"></div>

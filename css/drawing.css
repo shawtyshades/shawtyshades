@@ -123,6 +123,10 @@ body {
 
 /* drawing stuff*/
 
+#canvas {
+    touch-action: none;
+}
+
 .container {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
